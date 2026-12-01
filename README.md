@@ -75,7 +75,7 @@ I'm a Computer Science Engineer with experience in developing and optimizing pro
 ---
 ## Currently Working On
 
-* Nothing.
+* Practicing Japanese [ N5 ]
 
 ---
 
