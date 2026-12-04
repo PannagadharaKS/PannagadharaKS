@@ -70,7 +70,7 @@ I'm a Computer Science Engineer with experience in developing and optimizing pro
 
 * Frontend Software Developer Intern - Secqure.io [Apr/2021 - Oct/2021]
 * Software Developer Intern - Health Chain [Jan/2022 - Jun/2022]
-* Software Developer - Health Chain [Aug/2022 - Oct/2026]
+* Software Developer - Health Chain [Aug/2022 - May/2026]
 
 ---
 ## Currently Working On
